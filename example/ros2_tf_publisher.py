@@ -5,7 +5,7 @@ import tf2_ros
 import numpy as np
 from geometry_msgs.msg import TransformStamped
 from rcl_interfaces.msg import ParameterDescriptor, ParameterType
-import aruco_markers as am
+import markers as am
 
 
 class MyCameraCallback(Node, am.CameraViewerCallback):

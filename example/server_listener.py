@@ -1,6 +1,6 @@
 import sys
 import time
-import aruco_markers as am
+import markers as am
 
 """
 
@@ -15,7 +15,7 @@ $ aruco server
 
 Then in a second terminal, execute the following
 
-1. $ cd /path/to/aruco_markers/example
+1. $ cd /path/to/marker_studio/example
 2. $ python server_listener.py LABEL
 
 The LABEL should be an identifier, it can be anything.

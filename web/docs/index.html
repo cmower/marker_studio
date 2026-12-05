@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Track a marker layout in Python with MarkerTracker and the calibration files you export from MarkerStudio.">
+    <title>Python guide · MarkerStudio</title>
+    <link rel="icon" href="../icon.svg">
+    <link rel="stylesheet" href="./guide.css">
+  </head>
+  <body>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">Marker<span>Studio</span></a>
+        <span class="doc-label">Python docs</span>
+        <a class="back" href="../">Open workbench <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div class="intro-copy">
+          <h1>Track markers<br>in Python</h1>
+          <p>Use your camera calibration and marker layout to locate a printed sheet or mounted bundle in an OpenCV frame.</p>
+        </div>
+        <figure>
+          <svg class="frame" viewBox="165 143 494 296" role="img" aria-label="Four detected markers on the example sheet. ID 0 is the layout origin.">
+            <image href="./sample/frame.jpg" width="960" height="720"/>
+            <g fill="none" stroke="#1477df" stroke-width="3">
+              <path d="M318 211L405 218 400 304 314 300Z"/>
+              <path d="M433 220L514 226 507 308 428 305Z"/>
+              <path d="M313 330L398 332 393 414 309 414Z"/>
+              <path d="M426 333L505 336 499 415 421 414Z"/>
+            </g>
+            <path d="M313 209l-20-27h-32" fill="none" stroke="#155ba9" stroke-width="2"/>
+            <rect x="210" y="170" width="58" height="24" rx="4" fill="#154f8f"/>
+            <text x="239" y="187" text-anchor="middle" fill="white" font-family="monospace" font-size="15">ID 0</text>
+          </svg>
+          <figcaption><span>Layout origin</span><span>Z = 0.473 m</span></figcaption>
+        </figure>
+      </div>
+      <div class="reading-layout">
+        <nav aria-label="Python guide">
+          <h2>On this page</h2>
+          <a href="#install">Installation</a>
+          <a href="#track">Track a frame</a>
+          <a href="#pose">Read the pose</a>
+          <a class="reference" href="./annotated.html">Full API reference <span aria-hidden="true">→</span></a>
+        </nav>
+        <div class="guide">
+          <section id="install">
+            <h2>Installation</h2>
+            <p>Install the library from the MarkerStudio repository.</p>
+            <pre class="command"><code>python -m pip install git+https://github.com/cmower/marker_studio.git</code></pre>
+          </section>
+          <section id="track">
+            <h2>Track a frame</h2>
+            <p>Save <a href="../#calibrate">your camera calibration</a> and <a href="../#markers">marker layout</a> beside an image from the same camera. Use the resolution you calibrated.</p>
+            <div class="source">
+              <div class="file-title">track.py</div>
+              <pre><code><span class="kw">import</span> cv2
+<span class="kw">from</span> markers <span class="kw">import</span> MarkerTracker
+
+tracker = <span class="fn">MarkerTracker</span>(<span class="str">"camera.json"</span>, <span class="str">"markers.json"</span>)
+frame = cv2.<span class="fn">imread</span>(<span class="str">"frame.jpg"</span>)
+pose = tracker.<span class="fn">estimate_pose</span>(frame)
+
+<span class="kw">if</span> pose <span class="kw">is not None</span>:
+    <span class="fn">print</span>(pose.translation)  <span class="comment"># x, y, z in metres</span></code></pre>
+            </div>
+            <div class="samples"><strong>Try the example</strong><a href="./sample/camera.json" download>camera.json</a><a href="./sample/markers.json" download>markers.json</a><a href="./sample/frame.jpg" download>frame.jpg</a></div>
+          </section>
+          <section id="pose">
+            <h2>Read the pose</h2>
+            <p><code>estimate_pose(frame)</code> returns a <code>MarkerPose</code> when it finds the layout. A result of <code>None</code> means it could not estimate a pose for that frame.</p>
+            <dl>
+              <div><dt>pose.translation</dt><dd>Layout origin in camera coordinates, in metres. X points right, Y down and Z forward.</dd></div>
+              <div><dt>pose.rotation</dt><dd>A SciPy <code>Rotation</code> describing the layout’s orientation in the camera frame.</dd></div>
+              <div><dt>pose.transform()</dt><dd>A 4 × 4 matrix that maps layout coordinates into camera coordinates.</dd></div>
+            </dl>
+            <p class="migration">Updating an existing script? Change <code>from aruco_markers import MarkerTracker</code> to <code>from markers import MarkerTracker</code>. The old import is deprecated.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer><div class="wrap"><span>MarkerStudio</span><a href="https://github.com/cmower/marker_studio">View source on GitHub ↗</a></div></footer>
+  </body>
+</html>

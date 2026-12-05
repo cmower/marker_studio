@@ -5,18 +5,18 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="aruco_markers",
-    description="A compact Python package for handling ArUCo markers.",
+    description="Track ArUco markers and AprilTags with MarkerStudio calibration and layout files.",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    version="1.1.6",
+    version="1.2.0",
     author="Christopher E. Mower",
     author_email="christopher.mower@kcl.ac.uk",
     url="https://github.com/cmower/marker_studio",
-    packages=["aruco_markers"],
+    packages=["markers", "aruco_markers"],
     license="Apache License 2.0",
     entry_points={
         "console_scripts": [
-            "aruco = aruco_markers.main:main",
+            "aruco = markers.main:main",
         ],
     },
     project_urls={

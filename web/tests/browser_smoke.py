@@ -396,6 +396,12 @@ def check_edge_position(page, url, output):
 def check(page, url, output):
     page.goto(url)
     expect(page.locator(".brand")).to_have_text("MarkerStudio")
+    page.get_by_role("link", name="Python docs").click()
+    expect(page.get_by_role("heading", name="Track markers in Python")).to_be_visible()
+    expect(page.locator(".source code")).to_contain_text("from markers import MarkerTracker")
+    for sample in ("camera.json", "markers.json", "frame.jpg"):
+        assert page.request.get(url + "docs/sample/" + sample).ok
+    page.get_by_role("link", name="Open workbench").click()
     panels = page.locator(".workspace > .panel").evaluate_all(
         "(els) => els.map(el => el.getBoundingClientRect().bottom)"
     )

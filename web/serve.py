@@ -11,10 +11,18 @@ WEB = Path(__file__).resolve().parent
 
 
 class Preview(SimpleHTTPRequestHandler):
+    def translate_path(self, path):
+        local = Path(super().translate_path(path))
+        if not local.exists() and WEB / "docs" in local.parents:
+            reference = WEB.parent / "doc/html" / local.relative_to(WEB / "docs")
+            if reference.is_file():
+                return str(reference)
+        return str(local)
+
     def do_GET(self):
-        if self.path in ("/docs", "/docs/") and not (WEB / "docs/index.html").exists():
+        if self.path == "/docs/annotated.html" and not Path(self.translate_path(self.path)).exists():
             self.send_response(302)
-            self.send_header("Location", "https://github.com/cmower/marker_studio#python")
+            self.send_header("Location", "https://cmower.github.io/marker_studio/docs/annotated.html")
             self.end_headers()
             return
         super().do_GET()

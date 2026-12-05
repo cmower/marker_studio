@@ -12,11 +12,11 @@ From the repository root, run `python3 web/serve.py` and open [localhost:8000](h
 
 ## Python
 
-Install with `python -m pip install .` from the repository root. Use a frame from the calibrated camera.
+Install with `python -m pip install .` from the repository root. Use a frame from the calibrated camera. [Python guide](https://cmower.github.io/marker_studio/docs/)
 
 ```python
 import cv2
-from aruco_markers import MarkerTracker
+from markers import MarkerTracker
 
 tracker = MarkerTracker("camera.json", "markers.json")
 pose = tracker.estimate_pose(cv2.imread("frame.jpg"))

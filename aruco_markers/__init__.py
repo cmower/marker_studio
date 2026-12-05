@@ -1,11 +1,11 @@
-from .marker import Marker, ARUCO_DICT
-from .detect import (
-    MarkerPose,
-    load_camera_parameters,
-    load_detector,
-    SingleMarkerPoseEstimation,
-    BatchMarkerPoseEstimation,
-    detect_poses_from_camera,
+"""Compatibility imports for scripts written before MarkerStudio."""
+
+from warnings import warn as _warn
+
+_warn(
+    "aruco_markers is deprecated. Import from markers instead.",
+    DeprecationWarning,
+    stacklevel=2,
 )
-from .camera import Camera, cvCamera, CameraViewerCallback, CameraViewer, ServerCamera, NullCameraViewerCallback
-from .tracker import MarkerTracker
+
+from markers import *  # Re-export the original public API.

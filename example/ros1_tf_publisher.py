@@ -3,7 +3,7 @@ import rospy
 import tf2_ros
 import numpy as np
 from geometry_msgs.msg import TransformStamped
-import aruco_markers as am
+import markers as am
 
 
 class MyCameraCallback(am.CameraViewerCallback):

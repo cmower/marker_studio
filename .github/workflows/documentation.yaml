@@ -26,7 +26,6 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y doxygen graphviz
-          python3 gen_mainpage.py
           doxygen
 
       - name: Assemble static website
@@ -34,6 +33,7 @@ jobs:
           python3 web/tools/fetch_runtime.py
           mkdir -p public/docs
           cp -r doc/html/. public/docs/
+          cp -r web/docs/. public/docs/
           cp web/*.js web/*.css web/*.html web/*.svg web/dictionaries.json web/vision.py public/
           cp -r web/runtime public/
           touch public/.nojekyll
@@ -41,6 +41,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Verify installed Python API with the documentation example
+        run: |
+          python -m pip install .
+          python -I web/tests/python_smoke.py
 
       - name: Install Chromium for the browser tests
         run: |
