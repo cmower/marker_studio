@@ -4,5 +4,5 @@ authors:
 - family-names: "Mower"
   given-names: "Christopher E."
 title: "aruco_markers: A Compact Python Package for handling ArUCo markers"
-url: "https://github.com/cmower/aruco_markers"
+url: "https://github.com/cmower/marker_studio"
 date-released: 2023-03-25

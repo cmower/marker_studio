@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f1f7fd" />
+    <meta
+      name="description"
+      content="Print checkerboards, ArUco markers and AprilTags, calibrate your camera and test marker tracking directly in your browser."
+    />
+    <title>MarkerStudio</title>
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap mast">
+        <a class="brand" href="#checkerboard"
+          ><img src="./icon.svg" alt="" width="36" height="36" /><span
+            >Marker<strong>Studio</strong></span
+          ></a
+        >
+        <div class="links">
+          <a href="./docs/">Python docs</a
+          ><a href="https://github.com/cmower/marker_studio"><i data-icon="github"></i>GitHub</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <nav aria-label="Workbench">
+        <a href="#checkerboard"><i data-icon="board"></i>Checkerboard</a>
+        <a href="#calibrate"><i data-icon="aperture"></i>Calibrate camera</a>
+        <a href="#markers"><i data-icon="marker"></i>Generate markers</a>
+        <a href="#test"><i data-icon="scan"></i>Live test</a>
+      </nav>
+      <div class="heading">
+        <h1 id="title">Checkerboard generator</h1>
+        <p id="description">Create a true-to-scale calibration target for your camera.</p>
+        <ol id="calibration-steps" aria-label="Calibration instructions" hidden>
+          <li><a href="#checkerboard">Print the checkerboard</a> at 100% scale and mount it flat. Start your camera or select checkerboard photos.</li>
+          <li>Keep the whole board visible. Show it in the centre and near each edge, at different distances and tilts. With a webcam, hold still and click <strong>Capture checkerboard view</strong> for each pose.</li>
+          <li>Aim to fill all four coverage bars. After <span id="minimum-views"></span> distinct views, you can click <strong>Calculate calibration</strong> and download <code>camera.json</code>.</li>
+        </ol>
+      </div>
+      <div class="workspace">
+        <section class="panel settings" aria-labelledby="settings-title">
+          <div class="panel-head">
+            <i data-icon="sliders"></i>
+            <h2 id="settings-title">Print settings</h2>
+          </div>
+          <div id="controls"></div>
+        </section>
+        <section class="panel output" aria-labelledby="preview-title">
+          <div class="panel-head">
+            <i id="output-icon" data-icon="sheet"></i>
+            <h2 id="preview-title">Sheet preview</h2>
+            <span class="meta" id="preview-tag"></span>
+          </div>
+          <div id="viewport">
+            <div id="sheet"></div>
+            <video id="video" autoplay playsinline muted hidden></video
+            ><canvas id="image" hidden></canvas>
+            <div id="empty" hidden></div>
+          </div>
+          <p id="spacing-warning" role="status" hidden></p>
+          <div id="sheet-tools" hidden></div>
+          <div class="caption"><strong id="caption"></strong><span id="detail"></span></div>
+          <div id="coverage" hidden></div>
+        </section>
+      </div>
+      <div id="marker-editor" hidden></div>
+      <div id="notes" class="notes"></div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span><i data-icon="device"></i> Processed on your device</span><span>MarkerStudio</span>
+      </div>
+    </footer>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

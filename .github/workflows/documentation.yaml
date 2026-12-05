@@ -1,55 +1,63 @@
-name: Build documentation
+name: Publish MarkerStudio and Python documentation
 
 on:
-  pull_request:
-    types: [closed]
-    branches:
-      - master
-    # Only run the workflow when the pull request is merged
-    # and not when it is closed without merging
-    # To achieve this we can check the pull_request.merged flag
-    # and ensure it is true
-    # https://docs.github.com/en/actions/reference/context-and-expression-syntax-for-github-actions#github-context
-    # https://docs.github.com/en/actions/reference/events-that-trigger-workflows#pull_request
-    # https://docs.github.com/en/actions/reference/context-and-expression-syntax-for-github-actions#pull_requestmerged
-    # https://docs.github.com/en/actions/reference/context-and-expression-syntax-for-github-actions#booleans
-    if: github.event.pull_request.merged == true
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-gh-pages
+  cancel-in-progress: false
 
 jobs:
-
-  docs:
-
+  publish:
     runs-on: ubuntu-latest
-
-    env:
-      GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
-
     steps:
-
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
         with:
           submodules: true
 
-      - run: |
-          sudo apt install doxygen graphviz -y
-
-      - run: |
-          cd doc/
-          python gen_mainpage.py
+      - name: Build Python documentation
+        working-directory: doc
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y doxygen graphviz
+          python3 gen_mainpage.py
           doxygen
 
-      - run: |
-          cd doc/html
-          git init
-          touch .nojekyll
-          git add -A
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git commit -m 'deploy'
+      - name: Assemble static website
+        run: |
+          python3 web/tools/fetch_runtime.py
+          mkdir -p public/docs
+          cp -r doc/html/. public/docs/
+          cp web/*.js web/*.css web/*.html web/*.svg web/dictionaries.json web/vision.py public/
+          cp -r web/runtime public/
+          touch public/.nojekyll
 
-      - uses: ad-m/github-push-action@master
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify browser workflow at the project subpath
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+          python web/tests/browser_smoke.py public
+
+      - name: Publish to existing Pages branch
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          branch: gh-pages
-          force: true
-          directory: ./doc/html
+          publish_branch: gh-pages
+          publish_dir: ./public
+          enable_jekyll: false
+
+      # A branch push by GITHUB_TOKEN does not itself trigger a Pages build.
+      - name: Request GitHub Pages build
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

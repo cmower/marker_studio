@@ -4,23 +4,23 @@ import pathlib
 class LineFixer:
     def fix(self, line):
         line = line.replace(
-            "https://raw.githubusercontent.com/cmower/aruco_markers/master/doc/image/server-overview.png",
+            "https://raw.githubusercontent.com/cmower/marker_studio/master/doc/image/server-overview.png",
             "server-overview.png",
         )
         line = line.replace(
-            "https://raw.githubusercontent.com/cmower/aruco_markers/master/doc/image/marker.png",
+            "https://raw.githubusercontent.com/cmower/marker_studio/master/doc/image/marker.png",
             "marker.png",
         )
         line = line.replace(
-            "https://raw.githubusercontent.com/cmower/aruco_markers/master/doc/image/checkerboard.png",
+            "https://raw.githubusercontent.com/cmower/marker_studio/master/doc/image/checkerboard.png",
             "checkerboard.png",
         )
         line = line.replace(
-            "https://raw.githubusercontent.com/cmower/aruco_markers/master/doc/image/marker_ex.png",
+            "https://raw.githubusercontent.com/cmower/marker_studio/master/doc/image/marker_ex.png",
             "marker_ex.png",
         )
         line = line.replace(
-            "https://raw.githubusercontent.com/cmower/aruco_markers/master/doc/image/marker-with-mark.png",
+            "https://raw.githubusercontent.com/cmower/marker_studio/master/doc/image/marker-with-mark.png",
             "marker-with-mark.png",
         )
         return line

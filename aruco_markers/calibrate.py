@@ -1,4 +1,4 @@
-import os
+import shutil
 import re
 import math
 import time
@@ -14,7 +14,7 @@ import cv2
 import numpy as np
 
 np.set_printoptions(
-    precision=3, suppress=True, linewidth=os.get_terminal_size().columns
+    precision=3, suppress=True, linewidth=shutil.get_terminal_size().columns
 )
 DBL_EPSILON = np.finfo(np.float64).eps
 

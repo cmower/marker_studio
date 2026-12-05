@@ -8,3 +8,4 @@ from .detect import (
     detect_poses_from_camera,
 )
 from .camera import Camera, cvCamera, CameraViewerCallback, CameraViewer, ServerCamera, NullCameraViewerCallback
+from .tracker import MarkerTracker

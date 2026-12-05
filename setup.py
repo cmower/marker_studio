@@ -11,7 +11,7 @@ setup(
     version="1.1.6",
     author="Christopher E. Mower",
     author_email="christopher.mower@kcl.ac.uk",
-    url="https://github.com/cmower/aruco_markers",
+    url="https://github.com/cmower/marker_studio",
     packages=["aruco_markers"],
     license="Apache License 2.0",
     entry_points={
@@ -20,10 +20,10 @@ setup(
         ],
     },
     project_urls={
-        "Homepage": "https://cmower.github.io/aruco_markers/",
-        "Documentation": "https://cmower.github.io/aruco_markers/",
-        "Bug Tracker": "https://github.com/cmower/aruco_markers/issues",
-        "Source": "https://github.com/cmower/aruco_markers",
+        "Homepage": "https://cmower.github.io/marker_studio/",
+        "Documentation": "https://cmower.github.io/marker_studio/docs/",
+        "Bug Tracker": "https://github.com/cmower/marker_studio/issues",
+        "Source": "https://github.com/cmower/marker_studio",
     },
     install_requires=[
         "opencv-contrib-python",

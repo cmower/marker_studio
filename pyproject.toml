@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "aruco_markers"
 version = "1.1.6"
+dynamic = ["dependencies", "scripts"]
 authors = [
   { name="Christopher E. Mower", email="christopher.mower@kcl.ac.uk" },
 ]
@@ -18,7 +19,7 @@ classifiers = [
 ]
 
 [project.urls]
-"Homepage" = "https://cmower.github.io/aruco_markers/"
-"Documentation" = "https://cmower.github.io/aruco_markers/"
-"Bug Tracker" = "https://github.com/cmower/aruco_markers/issues"
-"Source" = "https://github.com/cmower/aruco_markers"
+"Homepage" = "https://cmower.github.io/marker_studio/"
+"Documentation" = "https://cmower.github.io/marker_studio/docs/"
+"Bug Tracker" = "https://github.com/cmower/marker_studio/issues"
+"Source" = "https://github.com/cmower/marker_studio"
