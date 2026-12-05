@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['data_5fpath_0',['data_path',['../classaruco__markers_1_1calibrate_1_1Checkerboard.html#a0221495a851961fa41dd38561fc640c6',1,'aruco_markers::calibrate::Checkerboard']]],
-  ['detect_5fposes_5ffrom_5fcamera_1',['detect_poses_from_camera',['../namespacearuco__markers_1_1detect.html#ac1e85d1a5d91ccaf9debf10685666dfb',1,'aruco_markers::detect']]],
-  ['dictionary_2',['dictionary',['../classaruco__markers_1_1marker_1_1Marker.html#a5156ce0ba8905c26a15595849572cea3',1,'aruco_markers::marker::Marker']]],
-  ['distcoeffs_3',['distCoeffs',['../classaruco__markers_1_1calibrate_1_1cvCalibrateOutput.html#aa29ced1f7155d5da8654cce4d86d32bc',1,'aruco_markers::calibrate::cvCalibrateOutput']]],
-  ['downsample_5ffile_5fnames_4',['downsample_file_names',['../namespacearuco__markers_1_1calibrate.html#aa8dfa56e8168e20528df7f4b7d1efb0c',1,'aruco_markers::calibrate']]]
+  ['data_5fpath_0',['data_path',['../classmarkers_1_1calibrate_1_1Checkerboard.html#a7f314af49fc7d717cc45f4bc03e3658c',1,'markers::calibrate::Checkerboard']]],
+  ['detect_5fposes_5ffrom_5fcamera_1',['detect_poses_from_camera',['../namespacemarkers_1_1detect.html#a938604d82a306d406b13feba29b9b94d',1,'markers::detect']]],
+  ['dictionary_2',['dictionary',['../classmarkers_1_1marker_1_1Marker.html#abcf14ceaa1fd8f35cac685dbb61f840a',1,'markers::marker::Marker']]],
+  ['distcoeffs_3',['distCoeffs',['../classmarkers_1_1calibrate_1_1cvCalibrateOutput.html#a4aa0b417527cb762e5fa18bdaf466d1d',1,'markers::calibrate::cvCalibrateOutput']]],
+  ['downsample_5ffile_5fnames_4',['downsample_file_names',['../namespacemarkers_1_1calibrate.html#ac895987c64f4b450d58a9008f489eba5',1,'markers::calibrate']]]
 ];

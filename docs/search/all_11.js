@@ -1,11 +1,11 @@
 var searchData=
 [
-  ['tag_0',['tag',['../classaruco__markers_1_1marker_1_1Marker.html#a82935ed85c8c544f52cb6461029a21d7',1,'aruco_markers.marker.Marker.tag'],['../classaruco__markers_1_1marker_1_1Marker.html#a3a0ae94e298d9b38ab18261894915f23',1,'aruco_markers.marker.Marker.tag(self)']]],
-  ['to_5fros_5fmsg_1',['to_ros_msg',['../classaruco__markers_1_1detect_1_1MarkerPose.html#a59ad71267b2994360efecdcc9e403743',1,'aruco_markers::detect::MarkerPose']]],
-  ['tobytes_2',['tobytes',['../classaruco__markers_1_1camera_1_1ServerCameraViewerCallback.html#a7a1b5a75acf8bcaac505da0662c36244',1,'aruco_markers::camera::ServerCameraViewerCallback']]],
+  ['tag_0',['tag',['../classmarkers_1_1marker_1_1Marker.html#a5b9ef5689735f8ff29d92b65d36dd039',1,'markers.marker.Marker.tag'],['../classmarkers_1_1marker_1_1Marker.html#a4f8d05d3cf28a4c02b8ba10cc8ff08cb',1,'markers.marker.Marker.tag(self)']]],
+  ['to_5fros_5fmsg_1',['to_ros_msg',['../classmarkers_1_1detect_1_1MarkerPose.html#a0d78686415a4b4b87ce9e0797861e39c',1,'markers::detect::MarkerPose']]],
+  ['tobytes_2',['tobytes',['../classmarkers_1_1camera_1_1ServerCameraViewerCallback.html#ae0f51b75117d5ea19737b64c173dac7e',1,'markers::camera::ServerCameraViewerCallback']]],
   ['tracker_2epy_3',['tracker.py',['../tracker_8py.html',1,'']]],
-  ['transform_4',['transform',['../classaruco__markers_1_1detect_1_1MarkerPose.html#a486cdb048efdc7bf6f47bed6022a96d0',1,'aruco_markers.detect.MarkerPose.transform()'],['../namespacearuco__markers_1_1detect.html#aaee5835e9649f3f5a8e6687278d833eb',1,'aruco_markers.detect.Transform']]],
-  ['translation_5',['translation',['../classaruco__markers_1_1detect_1_1MarkerPose.html#a0eca8c830fda1f5fc568ee387303f482',1,'aruco_markers::detect::MarkerPose']]],
-  ['true_6',['True',['../namespacearuco__markers_1_1calibrate.html#a8839b3006d22fc62b83517753ecd0639',1,'aruco_markers::calibrate']]],
-  ['tvecs_7',['tvecs',['../classaruco__markers_1_1calibrate_1_1cvCalibrateInputArgs.html#aa9f82005849a38595fe17ba719466a10',1,'aruco_markers.calibrate.cvCalibrateInputArgs.tvecs'],['../classaruco__markers_1_1calibrate_1_1cvCalibrateInputArgs.html#a5ce5096318b83da5d8962b1626daa591',1,'aruco_markers.calibrate.cvCalibrateInputArgs.tvecs']]]
+  ['transform_4',['transform',['../classmarkers_1_1detect_1_1MarkerPose.html#a94afd9d3246ac12878734da2a5378ce1',1,'markers.detect.MarkerPose.transform()'],['../namespacemarkers_1_1detect.html#ad25e7da61711ae06dd6cbd3c3c29aaa9',1,'markers.detect.Transform']]],
+  ['translation_5',['translation',['../classmarkers_1_1detect_1_1MarkerPose.html#a5e5e4706e9f6d3792e36de4ff17734c4',1,'markers::detect::MarkerPose']]],
+  ['true_6',['True',['../namespacemarkers_1_1calibrate.html#a0378b2644f8de9974c1aea08f007be05',1,'markers::calibrate']]],
+  ['tvecs_7',['tvecs',['../classmarkers_1_1calibrate_1_1cvCalibrateInputArgs.html#a83ba4880078d56097aa02ee8efa8097f',1,'markers.calibrate.cvCalibrateInputArgs.tvecs'],['../classmarkers_1_1calibrate_1_1cvCalibrateInputArgs.html#a5522a74fdd7d044083d262fb6e6ecf08',1,'markers.calibrate.cvCalibrateInputArgs.tvecs']]]
 ];

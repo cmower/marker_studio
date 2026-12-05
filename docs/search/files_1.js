@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['detect_2epy_0',['detect.py',['../detect_8py.html',1,'']]]
+  ['calibrate_2epy_0',['calibrate.py',['../calibrate_8py.html',1,'']]],
+  ['camera_2epy_1',['camera.py',['../camera_8py.html',1,'']]]
 ];

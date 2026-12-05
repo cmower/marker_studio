@@ -1,0 +1,18 @@
+html {
+    --primary-color: #155fa9;
+    --font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    --font-family-monospace: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+    --content-maxwidth: 1120px;
+}
+@media (prefers-color-scheme: light) {
+    html {
+        --page-foreground-color: #152a44;
+        --page-secondary-foreground-color: #486078;
+        --separator-color: #cfdae5;
+        --fragment-background: #f2f6fa;
+        --tablehead-background: #eaf3fe;
+    }
+    div.header { background: #eaf3fe; }
+}
+#projectlogo img { width: 36px; height: 36px; }
+#projectname, div.title { letter-spacing: -.035em; }

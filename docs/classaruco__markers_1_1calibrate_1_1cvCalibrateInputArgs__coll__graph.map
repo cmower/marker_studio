@@ -1,9 +1,0 @@
-<map id="aruco_markers.calibrate.cvCalibrateInputArgs" name="aruco_markers.calibrate.cvCalibrateInputArgs">
-<area shape="rect" id="Node000001" title=" " alt="" coords="45,181,243,221"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,51,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="29,44,33,99,41,129,55,156,69,169,85,179,82,183,65,173,51,159,36,131,27,100,23,44"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="116,5,172,31"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,45,147,181,141,181,141,45"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="214,5,274,31"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="247,45,241,100,232,131,217,159,204,173,189,183,186,179,201,169,212,156,227,129,236,99,242,44"/>
-</map>

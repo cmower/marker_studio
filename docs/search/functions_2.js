@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['buffer_5fsize_0',['buffer_size',['../classaruco__markers_1_1camera_1_1SenderServer.html#a7a41ea8c75a39681f9e871c4200f06e3',1,'aruco_markers.camera.SenderServer.buffer_size()'],['../classaruco__markers_1_1camera_1_1UDPSenderServer.html#a602ecd00c01a66f66052814c5d3511ef',1,'aruco_markers.camera.UDPSenderServer.buffer_size()']]]
+  ['buffer_5fsize_0',['buffer_size',['../classmarkers_1_1camera_1_1SenderServer.html#a166eadf6f5776ec50c912686aaa1bdd8',1,'markers.camera.SenderServer.buffer_size()'],['../classmarkers_1_1camera_1_1UDPSenderServer.html#a39c76dd68aaab6cc1a15d7c69c75781c',1,'markers.camera.UDPSenderServer.buffer_size()']]]
 ];

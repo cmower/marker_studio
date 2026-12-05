@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['width_0',['width',['../classaruco__markers_1_1calibrate_1_1Checkerboard.html#a0fdd3475c5e41cf3a8f6a23965137642',1,'aruco_markers.calibrate.Checkerboard.width'],['../classaruco__markers_1_1calibrate_1_1Checkerboard.html#a966ffc42f83d5ad8a8a870ed1c607014',1,'aruco_markers.calibrate.Checkerboard.width'],['../classaruco__markers_1_1marker_1_1Marker.html#a5651c1963b1bd2873de69cdac0451aa5',1,'aruco_markers.marker.Marker.width']]],
-  ['window_5fname_1',['window_name',['../classaruco__markers_1_1camera_1_1CameraViewer.html#a6c726b72fa628a1b51468cc008314cf3',1,'aruco_markers::camera::CameraViewer']]]
+  ['width_0',['width',['../classmarkers_1_1calibrate_1_1Checkerboard.html#a177771fea27a52abdeb5bbd24842e00f',1,'markers.calibrate.Checkerboard.width'],['../classmarkers_1_1calibrate_1_1Checkerboard.html#a7620bb190bd3b5f7a52995b5f584d3be',1,'markers.calibrate.Checkerboard.width'],['../classmarkers_1_1marker_1_1Marker.html#a971fcb43ba3c130414aa65d2185bb5ba',1,'markers.marker.Marker.width']]],
+  ['window_5fname_1',['window_name',['../classmarkers_1_1camera_1_1CameraViewer.html#ace567612ed0be52424f828d782bf2148',1,'markers::camera::CameraViewer']]]
 ];

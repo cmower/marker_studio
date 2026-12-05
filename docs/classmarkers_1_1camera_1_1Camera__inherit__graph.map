@@ -1,0 +1,11 @@
+<map id="markers.camera.Camera" name="markers.camera.Camera">
+<area shape="rect" id="Node000001" title="Base class for a Camera." alt="" coords="144,79,327,104"/>
+<area shape="rect" id="Node000003" href="$classmarkers_1_1camera_1_1ServerCamera.html" title=" " alt="" coords="5,152,231,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="206,113,139,154,136,149,203,109"/>
+<area shape="rect" id="Node000004" href="$classmarkers_1_1camera_1_1cvCamera.html" title="Interface to the OpenCV camera." alt="" coords="255,152,453,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="268,109,336,149,333,154,265,113"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="195,5,275,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,44,238,79,233,79,233,44"/>
+<area shape="rect" id="Node000005" href="$classmarkers_1_1camera_1_1ZEDMCamera.html" title=" " alt="" coords="243,225,465,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="357,191,357,225,351,225,351,191"/>
+</map>

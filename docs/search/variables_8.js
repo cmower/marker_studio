@@ -1,11 +1,11 @@
 var searchData=
 [
-  ['id_0',['id',['../classaruco__markers_1_1marker_1_1Marker.html#a4a0ae436be1dcd1201bf773dfd0f2d68',1,'aruco_markers.marker.Marker.id'],['../classaruco__markers_1_1marker_1_1Marker.html#a79922819cbcecdb3d63e87b4159df161',1,'aruco_markers.marker.Marker.id']]],
-  ['ids_1',['ids',['../classaruco__markers_1_1detect_1_1BatchMarkerPoseEstimation.html#ab0b2e5fa467e27c5003d979fd2d4cfe5',1,'aruco_markers::detect::BatchMarkerPoseEstimation']]],
-  ['image_5fsize_2',['image_size',['../classaruco__markers_1_1tracker_1_1MarkerTracker.html#aa183b7d3ff55f0dccb9240219e8ec0cd',1,'aruco_markers::tracker::MarkerTracker']]],
-  ['imagepoints_3',['imagepoints',['../classaruco__markers_1_1calibrate_1_1cvCalibrateInputArgs.html#aef84109849e638b5f044ba0cc3b546ca',1,'aruco_markers.calibrate.cvCalibrateInputArgs.imagePoints'],['../classaruco__markers_1_1calibrate_1_1cvCalibrateInputArgs.html#a1c28f75c70036ac0d30fb01c10add58d',1,'aruco_markers.calibrate.cvCalibrateInputArgs.imagePoints']]],
-  ['imagesize_4',['imagesize',['../classaruco__markers_1_1calibrate_1_1cvCalibrateInputArgs.html#add776194c45adf09590ff29d9513cfc8',1,'aruco_markers.calibrate.cvCalibrateInputArgs.imageSize'],['../classaruco__markers_1_1calibrate_1_1cvCalibrateInputArgs.html#adee651e43172424dfac7b408aca17366',1,'aruco_markers.calibrate.cvCalibrateInputArgs.imageSize']]],
-  ['index_5',['index',['../classaruco__markers_1_1camera_1_1cvCamera.html#a98bdf5830a05fc6a34ade8db818cbd23',1,'aruco_markers::camera::cvCamera']]],
-  ['input_6',['input',['../classaruco__markers_1_1calibrate_1_1Calibrator.html#af1e18ca04eaf542be6e87c9a35b2655c',1,'aruco_markers::calibrate::Calibrator']]],
-  ['is_5fclosed_7',['is_closed',['../classaruco__markers_1_1camera_1_1CameraViewer.html#ac6bb0e1c1a9c1e0a786ac43f3a0a58b0',1,'aruco_markers::camera::CameraViewer']]]
+  ['id_0',['id',['../classmarkers_1_1marker_1_1Marker.html#af0c0d0ab438e7c4f91969f0c51c1040d',1,'markers.marker.Marker.id'],['../classmarkers_1_1marker_1_1Marker.html#aa419d17bb3266d441e4358f8fa716558',1,'markers.marker.Marker.id']]],
+  ['ids_1',['ids',['../classmarkers_1_1detect_1_1BatchMarkerPoseEstimation.html#abfe409e9ef60e667aa6e3ea705bf1968',1,'markers::detect::BatchMarkerPoseEstimation']]],
+  ['image_5fsize_2',['image_size',['../classmarkers_1_1tracker_1_1MarkerTracker.html#ada9179356ab42e2ec7e3668beecbc7de',1,'markers::tracker::MarkerTracker']]],
+  ['imagepoints_3',['imagepoints',['../classmarkers_1_1calibrate_1_1cvCalibrateInputArgs.html#aef0c11404c54ea7b8410d76153eb2b07',1,'markers.calibrate.cvCalibrateInputArgs.imagePoints'],['../classmarkers_1_1calibrate_1_1cvCalibrateInputArgs.html#ac444338d06ef2417c801a3018d37908f',1,'markers.calibrate.cvCalibrateInputArgs.imagePoints']]],
+  ['imagesize_4',['imagesize',['../classmarkers_1_1calibrate_1_1cvCalibrateInputArgs.html#abd965b33e47658a981a5e258fcb0ff3f',1,'markers.calibrate.cvCalibrateInputArgs.imageSize'],['../classmarkers_1_1calibrate_1_1cvCalibrateInputArgs.html#a52b4ec4c988b18417651ee3b5039c07c',1,'markers.calibrate.cvCalibrateInputArgs.imageSize']]],
+  ['index_5',['index',['../classmarkers_1_1camera_1_1cvCamera.html#a045e904bbd3f3d5759c988dbaca4314a',1,'markers::camera::cvCamera']]],
+  ['input_6',['input',['../classmarkers_1_1calibrate_1_1Calibrator.html#a9aed6a4ad0f1affbfc30d8dfcfe52e5e',1,'markers::calibrate::Calibrator']]],
+  ['is_5fclosed_7',['is_closed',['../classmarkers_1_1camera_1_1CameraViewer.html#a275624a5bb086524b6744da82ec5e83d',1,'markers::camera::CameraViewer']]]
 ];

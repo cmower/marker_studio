@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['batchmarkerposeestimation_0',['BatchMarkerPoseEstimation',['../classaruco__markers_1_1detect_1_1BatchMarkerPoseEstimation.html',1,'aruco_markers::detect']]],
-  ['borderbits_1',['borderbits',['../classaruco__markers_1_1marker_1_1Marker.html#abf54575d22756ebb70cd4f1447be7766',1,'aruco_markers::marker::Marker']]],
-  ['buffer_5fsize_2',['buffer_size',['../classaruco__markers_1_1camera_1_1ServerCamera.html#a68342932c98b8d46b9e2bc7718873a2e',1,'aruco_markers.camera.ServerCamera.BUFFER_SIZE'],['../classaruco__markers_1_1camera_1_1SenderServer.html#a7a41ea8c75a39681f9e871c4200f06e3',1,'aruco_markers.camera.SenderServer.buffer_size()'],['../classaruco__markers_1_1camera_1_1UDPSenderServer.html#a602ecd00c01a66f66052814c5d3511ef',1,'aruco_markers.camera.UDPSenderServer.buffer_size()']]]
+  ['batchmarkerposeestimation_0',['BatchMarkerPoseEstimation',['../classmarkers_1_1detect_1_1BatchMarkerPoseEstimation.html',1,'markers::detect']]],
+  ['borderbits_1',['borderbits',['../classmarkers_1_1marker_1_1Marker.html#aaf238b21da8e320e184f688d76c006d2',1,'markers::marker::Marker']]],
+  ['buffer_5fsize_2',['buffer_size',['../classmarkers_1_1camera_1_1ServerCamera.html#a84269e003b3c5aa6ee0f97186da5d5ab',1,'markers.camera.ServerCamera.BUFFER_SIZE'],['../classmarkers_1_1camera_1_1SenderServer.html#a166eadf6f5776ec50c912686aaa1bdd8',1,'markers.camera.SenderServer.buffer_size()'],['../classmarkers_1_1camera_1_1UDPSenderServer.html#a39c76dd68aaab6cc1a15d7c69c75781c',1,'markers.camera.UDPSenderServer.buffer_size()']]]
 ];

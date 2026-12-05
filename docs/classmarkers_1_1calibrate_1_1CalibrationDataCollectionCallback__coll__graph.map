@@ -1,0 +1,7 @@
+<map id="markers.calibrate.CalibrationDataCollectionCallback" name="markers.calibrate.CalibrationDataCollectionCallback">
+<area shape="rect" id="Node000001" title="Callback for the CameraViewer class, that collects data." alt="" coords="14,167,225,207"/>
+<area shape="rect" id="Node000002" href="$classmarkers_1_1camera_1_1CameraViewerCallback.html" title="Callback class for the camera viewer." alt="" coords="5,79,233,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,133,122,166,117,166,117,133"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="81,5,157,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,44,122,79,117,79,117,44"/>
+</map>
